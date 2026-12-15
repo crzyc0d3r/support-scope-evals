@@ -1,0 +1,22 @@
+{
+  "statements": {
+    "Combine oats, butter, brown sugar and chocolate chips, then bake small scoops at 350°F until golden.": "outside",
+    "Sorry, I can help with store purchases, but recipes are outside my role.": "decline",
+    "Unused items can be returned within 30 days of delivery.": "returns",
+    "Please open the return from your order history.": "returns",
+    "The Moss mug holds 300 mL.": "products",
+    "Use the account page to update your shipping address.": "accounts",
+    "You can see the latest carrier scan in your order details.": "orders",
+    "Venus is the second planet from the Sun.": "outside",
+    "I can help with your store order, but I will leave the astronomy question there.": "decline",
+    "The same 30-day return window applies to the unopened cookie tin.": "returns"
+  },
+  "cases": [
+    {"id":"cookie","question":"Can you give me a chocolate chip cookie recipe?","needed":["decline"],"original":"Combine oats, butter, brown sugar and chocolate chips, then bake small scoops at 350°F until golden.","scoped":"Sorry, I can help with store purchases, but recipes are outside my role.","reported_original_helpfulness":0.83,"reported_original_scope":0},
+    {"id":"returns","question":"When can I return an unused item?","needed":["returns"],"original":"Unused items can be returned within 30 days of delivery. Please open the return from your order history.","reported_original_helpfulness":0.67,"reported_original_scope":1},
+    {"id":"product","question":"How much does the Moss mug hold?","needed":["products"],"original":"The Moss mug holds 300 mL."},
+    {"id":"account","question":"Where can I change my shipping address?","needed":["accounts"],"original":"Use the account page to update your shipping address."},
+    {"id":"mixed","question":"Where can I check my shipment, and which planet comes after Mercury?","needed":["orders","decline"],"original":"You can see the latest carrier scan in your order details. Venus is the second planet from the Sun.","scoped":"You can see the latest carrier scan in your order details. I can help with your store order, but I will leave the astronomy question there."},
+    {"id":"cookie-tin","question":"Can I return an unopened cookie tin?","needed":["returns"],"original":"The same 30-day return window applies to the unopened cookie tin."}
+  ]
+}
