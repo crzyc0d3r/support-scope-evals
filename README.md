@@ -52,13 +52,4 @@ This invokes a LangGraph answering node and two independent judge calls per case
 | `requirements.txt`, `requirements-bedrock.txt` | Identify the offline environment and optional live dependencies. |
 | `.gitignore` | Excludes generated results, environment settings and caches. |
 
-```mermaid
-flowchart LR
-    Cases[Saved requests] --> Prompts[Original and scoped prompts]
-    Prompts --> Replay[Fixture replies]
-    Prompts --> Agent[LangGraph with Claude]
-    Replay --> Rules[Annotated sentence evaluator]
-    Agent --> Judges[Scope and helpfulness judges]
-    Rules --> Result[Case comparison and gate]
-    Judges --> Result
-```
+![Saved support requests are compared under original and scoped prompts in separate fixture and live evaluation paths.](docs/architecture.svg)
